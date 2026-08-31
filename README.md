@@ -1,7 +1,7 @@
 <!-- Public GitHub profile README for https://github.com/daijx-ai -->
 
 <p align="center">
-  <img src="./assets/agent-systems.svg" alt="Dai Jingxuan — agent systems, evidence, and useful tools" width="100%" />
+  <img src="./assets/agent-systems-flow.gif" alt="Dai Jingxuan — flowing agent systems, evidence, and useful tools" width="100%" />
 </p>
 
 <h1 align="center">Jingxuan Dai / 戴敬轩</h1>
