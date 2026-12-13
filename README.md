@@ -1,65 +1,27 @@
-<!-- Public GitHub profile README for https://github.com/daijx-ai -->
+# 戴敬轩 · Jingxuan Dai
 
-<p align="center">
-  <img src="./assets/agent-systems-flow.gif" alt="Dai Jingxuan — flowing agent systems, evidence, and useful tools" width="100%" />
-</p>
+我给用 AI 写代码的人做工具，也做了两个和时间有关的项目。一个帮我安排今天，另一个帮我决定周末去哪儿。
 
-<h1 align="center">Jingxuan Dai / 戴敬轩</h1>
+I build tools for people who code with AI. Two other projects help me plan my day and pick a weekend trip.
 
-<p align="center">
-  <strong>Agent systems · evidence-gated delivery · local-first tools</strong>
-</p>
+[个人网站 · Website](https://daijx.com/) · [全部仓库 · All repositories](https://github.com/daijx-ai?tab=repositories)
 
-<p align="center">
-  I turn ambiguous work into tools, workflows, and small products that can be checked against reality.<br />
-  我把模糊的工作变成可验证的工具、工作流与产品。
-</p>
+## [SkillWitness](https://github.com/daijx-ai/skillwitness) · Agent 用过这个 Skill 吗？
 
-<p align="center">
-  <a href="https://github.com/daijx-ai?tab=repositories">ALL REPOSITORIES</a>
-  · <a href="https://github.com/daijx-ai/tospec">TOSPEC</a>
-  · <a href="https://github.com/daijx-ai/ai-native-sdlc">AI-NATIVE SDLC</a>
-</p>
+打开[模拟报告](https://daijx-ai.github.io/skillwitness/demo.html)，看 Claude Code 和 Codex 两列里的 `PVE???`。前三个字母说明找到了文件、格式检查通过、路径也符合要求。后三个问号才是我关心的事——Agent 发现它了吗？启用了吗？这次真的调用了吗？缺少证据时，SkillWitness 会保留问号。
 
-<p align="center">
-  <img src="./assets/working-loop.svg" alt="Observe, specify, build, verify, evolve" width="100%" />
-</p>
+**Did the agent actually use the skill?** In the [sample report](https://daijx-ai.github.io/skillwitness/demo.html), Claude Code and Codex both show `PVE???`. The file exists, passes validation and sits in an eligible directory. The three question marks mean we still lack evidence of discovery, enablement and invocation.
 
-## What I build
+## [时间地图 · TimeMap](https://github.com/daijx-ai/timemap)
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <strong>01 / AGENT WORKFLOWS</strong><br /><br />
-      Skills, operating rules, and evaluation gates that make coding agents useful beyond a demo.
-    </td>
-    <td width="33%" valign="top">
-      <strong>02 / EVIDENCE-FIRST DELIVERY</strong><br /><br />
-      Small, observable delivery loops that distinguish a claim from a verified result.
-    </td>
-    <td width="33%" valign="top">
-      <strong>03 / LOCAL-FIRST PRODUCTS</strong><br /><br />
-      Calm tools for people who want real work to move forward without adding unnecessary ceremony.
-    </td>
-  </tr>
-</table>
+从西安出发，单程只有 3 小时，能去龙门石窟吗？打开[时间地图](https://timemap.daijx.com/)，点「看这次实测」，对比坐高铁加接驳和全程自驾要多久。
 
-## Selected work
+**Where can you go in three hours?** Open [TimeMap](https://timemap.daijx.com/) and select “看这次实测” to compare door-to-door travel times by rail plus local transport and by car from Xi’an to the Longmen Grottoes.
 
-- **[ToSpec](https://github.com/daijx-ai/tospec)** — Build to spec, prove it works, and stop scope creep in AI coding agents.
-- **[AI-native SDLC](https://github.com/daijx-ai/ai-native-sdlc)** — An evidence-gated lifecycle router for AI-assisted software delivery.
-- **[Cross-Agent Review](https://github.com/daijx-ai/cross-agent-review)** — Auditable frozen-subject review across multiple AI runtimes.
-- **[SkillWitness](https://github.com/daijx-ai/skillwitness)** — Validate exactly what an Agent Skill does, and does not, demonstrate.
-- **[Project Radar](https://github.com/daijx-ai/project-radar)** — A native macOS menu-bar dashboard for multi-agent project progress.
+## [朝夕 · Dawn to Dusk](https://github.com/daijx-ai/dawn-to-dusk)
 
-## How I work
+周三下午的会放进日程，想读但还没排时间的书留在清单。两边都能在 Mac 上查看，数据保存在本机。
 
-> Clear scope. Real evidence. Reversible decisions.
+**What belongs on the calendar?** Wednesday’s meeting gets a time slot. The book I want to read stays on the checklist. Dawn to Dusk keeps both on my Mac.
 
-- Start from the user task, not a feature showroom.
-- Keep implementation, integration, and user-visible proof separate.
-- Prefer a small useful system over an impressive but untestable one.
-
-<p align="center">
-  <sub>Ideas are cheap. Useful systems have to survive contact with reality.</sub>
-</p>
+[安装说明 · Setup](https://github.com/daijx-ai/dawn-to-dusk#安装) · [下载 · Releases](https://github.com/daijx-ai/dawn-to-dusk/releases/latest) · macOS 15+
