@@ -12,6 +12,12 @@ I build tools for people who code with AI. Two other projects help me plan my da
 
 **Did the agent actually use the skill?** In the [sample report](https://daijx-ai.github.io/skillwitness/demo.html), Claude Code and Codex both show `PVE???`. The file exists, passes validation and sits in an eligible directory. The three question marks mean we still lack evidence of discovery, enablement and invocation.
 
+## [叠看 · PPTX Compare](https://github.com/daijx-ai/pptx-compare)
+
+打开[示例](https://daijx-ai.github.io/pptx-compare/)，点第 2 页看调查点数量从 128 变成 182。再点 `4 → 3`，海景图还在吗？PPTX 预览是结构示意，核对原画面请用两版幻灯片的导出图。
+
+Open the [demo](https://daijx-ai.github.io/pptx-compare/) and select slide 2. The survey site count goes from 128 to 182. On `4 → 3`, is the seascape still there? PPTX previews show structure. Compare images exported from both decks to see the actual layouts.
+
 ## [时间地图 · TimeMap](https://github.com/daijx-ai/timemap)
 
 从西安出发，单程只有 3 小时，能去龙门石窟吗？打开[时间地图](https://timemap.daijx.com/)，点「看这次实测」，对比坐高铁加接驳和全程自驾要多久。
