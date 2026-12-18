@@ -12,11 +12,11 @@ I build tools for people who code with AI. Two other projects help me plan my da
 
 **Did the agent actually use the skill?** In the [sample report](https://daijx-ai.github.io/skillwitness/demo.html), Claude Code and Codex both show `PVE???`. The file exists, passes validation and sits in an eligible directory. The three question marks mean we still lack evidence of discovery, enablement and invocation.
 
-## [叠看 · PPTX Compare](https://github.com/daijx-ai/pptx-compare)
+## [Clawd on Desk](https://github.com/rullerzhou-afk/clawd-on-desk) · 开源贡献
 
-打开[示例](https://daijx-ai.github.io/pptx-compare/)，点第 2 页看调查点数量从 128 变成 182。再点 `4 → 3`，海景图还在吗？PPTX 预览是结构示意，核对原画面请用两版幻灯片的导出图。
+我给 Clawd on Desk 加了两个功能。现在能在桌面上看 [Codex 的计划进度](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1193)，也能[同时跟进多个本地配置](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1196)，各自的会话和审批分开处理。两个改动都已合并。
 
-Open the [demo](https://daijx-ai.github.io/pptx-compare/) and select slide 2. The survey site count goes from 128 to 182. On `4 → 3`, is the seascape still there? PPTX previews show structure. Compare images exported from both decks to see the actual layouts.
+I contributed two features to Clawd on Desk: [Codex plan progress](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1193) and [multi-profile monitoring](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1196) that keeps sessions and approvals separate. Both pull requests were merged.
 
 ## [时间地图 · TimeMap](https://github.com/daijx-ai/timemap)
 
